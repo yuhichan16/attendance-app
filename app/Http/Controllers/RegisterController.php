@@ -2,17 +2,12 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
+use Illuminate\Http\RegisterRequest;
 
 class RegisterController extends Controller
 {
     public function index()
     {
-        return view('user.register');
-    }
-
-    public function login()
-    {
-        return view('user.user-login');
+        return view('user.register'); //画面表示
     }
 }

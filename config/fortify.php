@@ -73,7 +73,7 @@ return [
     |
     */
 
-    'home' => '/home',
+    'home' => '/login',
 
     /*
     |--------------------------------------------------------------------------
@@ -149,6 +149,7 @@ return [
         // Features::emailVerification(),
         Features::updateProfileInformation(),
         Features::updatePasswords(),
+        \Laravel\Fortify\Features::registration(),
         Features::twoFactorAuthentication([
             'confirm' => true,
             'confirmPassword' => true,
